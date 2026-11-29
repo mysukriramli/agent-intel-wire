@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-11-29T04:29:29.047134+00:00",
+    "generated_at": "2026-11-29T14:43:34.417934+00:00",
     "total_items": 277,
     "schema_version": "1.0.0"
   },
@@ -2014,8 +2014,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 40960,
-      "prompt_cost_per_1m_usd": 0.085,
-      "completion_cost_per_1m_usd": 0.125,
+      "prompt_cost_per_1m_usd": 0.078,
+      "completion_cost_per_1m_usd": 0.114,
       "supports_tools": true,
       "supports_structured_output": true
     },
