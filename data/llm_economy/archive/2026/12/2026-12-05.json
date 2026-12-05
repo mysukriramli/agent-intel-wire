@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-05T14:52:18.946225+00:00",
-    "total_items": 275,
+    "generated_at": "2026-12-05T23:35:58.287422+00:00",
+    "total_items": 267,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -1937,8 +1937,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.102,
-      "completion_cost_per_1m_usd": 0.765,
+      "prompt_cost_per_1m_usd": 0.116,
+      "completion_cost_per_1m_usd": 0.867,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2082,17 +2082,6 @@
       "max_output_tokens": 235929,
       "prompt_cost_per_1m_usd": 0.12,
       "completion_cost_per_1m_usd": 0.8,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "provider": "mistralai",
-      "context_window_tokens": 262144,
-      "max_output_tokens": 209715,
-      "prompt_cost_per_1m_usd": 0.4,
-      "completion_cost_per_1m_usd": 2.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2552,9 +2541,9 @@
       "name": "OpenAI: gpt-oss-20b",
       "provider": "openai",
       "context_window_tokens": 131072,
-      "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.17,
-      "completion_cost_per_1m_usd": 0.36,
+      "max_output_tokens": 117964,
+      "prompt_cost_per_1m_usd": 0.03,
+      "completion_cost_per_1m_usd": 0.13,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2621,17 +2610,6 @@
       "max_output_tokens": 32768,
       "prompt_cost_per_1m_usd": 0.59,
       "completion_cost_per_1m_usd": 0.79,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "provider": "mistralai",
-      "context_window_tokens": 131072,
-      "max_output_tokens": 104857,
-      "prompt_cost_per_1m_usd": 2.0,
-      "completion_cost_per_1m_usd": 6.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2834,17 +2812,6 @@
       "supports_structured_output": true
     },
     {
-      "model_id": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "provider": "mistralai",
-      "context_window_tokens": 128000,
-      "max_output_tokens": 102400,
-      "prompt_cost_per_1m_usd": 2.0,
-      "completion_cost_per_1m_usd": 6.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
       "model_id": "google/gemini-nano-banana-2.1",
       "name": "Google: Nano Banana 2.1",
       "provider": "google",
@@ -2886,17 +2853,6 @@
       "prompt_cost_per_1m_usd": 2.0,
       "completion_cost_per_1m_usd": 12.0,
       "supports_tools": false,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "provider": "mistralai",
-      "context_window_tokens": 65536,
-      "max_output_tokens": 52428,
-      "prompt_cost_per_1m_usd": 2.0,
-      "completion_cost_per_1m_usd": 6.0,
-      "supports_tools": true,
       "supports_structured_output": true
     },
     {
@@ -2944,17 +2900,6 @@
       "supports_structured_output": true
     },
     {
-      "model_id": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "provider": "mistralai",
-      "context_window_tokens": 32768,
-      "max_output_tokens": 26214,
-      "prompt_cost_per_1m_usd": 0.2,
-      "completion_cost_per_1m_usd": 0.6,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
       "model_id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "provider": "mistralai",
@@ -2988,17 +2933,6 @@
       "supports_structured_output": true
     },
     {
-      "model_id": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "provider": "openai",
-      "context_window_tokens": 16385,
-      "max_output_tokens": 4096,
-      "prompt_cost_per_1m_usd": 3.0,
-      "completion_cost_per_1m_usd": 4.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
       "model_id": "google/gemma-2-27b-it",
       "name": "Google: Gemma 2 27B",
       "provider": "google",
@@ -3007,28 +2941,6 @@
       "prompt_cost_per_1m_usd": 0.65,
       "completion_cost_per_1m_usd": 0.65,
       "supports_tools": false,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "provider": "openai",
-      "context_window_tokens": 8191,
-      "max_output_tokens": 4096,
-      "prompt_cost_per_1m_usd": 30.0,
-      "completion_cost_per_1m_usd": 60.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "provider": "openai",
-      "context_window_tokens": 4095,
-      "max_output_tokens": 3685,
-      "prompt_cost_per_1m_usd": 1.0,
-      "completion_cost_per_1m_usd": 2.0,
-      "supports_tools": true,
       "supports_structured_output": true
     }
   ]
