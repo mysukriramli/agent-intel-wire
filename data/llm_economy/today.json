@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-04T20:03:17.103753+00:00",
+    "generated_at": "2026-12-05T05:05:15.491305+00:00",
     "total_items": 275,
     "schema_version": "1.0.0"
   },
@@ -892,8 +892,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.7167,
-      "completion_cost_per_1m_usd": 1.5216,
+      "prompt_cost_per_1m_usd": 0.4733,
+      "completion_cost_per_1m_usd": 1.5215,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1937,8 +1937,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.12,
-      "completion_cost_per_1m_usd": 0.9,
+      "prompt_cost_per_1m_usd": 0.11,
+      "completion_cost_per_1m_usd": 0.824,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2025,8 +2025,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 40960,
-      "prompt_cost_per_1m_usd": 0.085,
-      "completion_cost_per_1m_usd": 0.125,
+      "prompt_cost_per_1m_usd": 0.079,
+      "completion_cost_per_1m_usd": 0.116,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2377,8 +2377,8 @@
       "provider": "deepseek",
       "context_window_tokens": 163840,
       "max_output_tokens": 147456,
-      "prompt_cost_per_1m_usd": 0.26,
-      "completion_cost_per_1m_usd": 0.38,
+      "prompt_cost_per_1m_usd": 0.259,
+      "completion_cost_per_1m_usd": 0.8,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2531,8 +2531,8 @@
       "provider": "openai",
       "context_window_tokens": 131072,
       "max_output_tokens": 117964,
-      "prompt_cost_per_1m_usd": 0.03,
-      "completion_cost_per_1m_usd": 0.187,
+      "prompt_cost_per_1m_usd": 0.09,
+      "completion_cost_per_1m_usd": 0.36,
       "supports_tools": true,
       "supports_structured_output": true
     },
