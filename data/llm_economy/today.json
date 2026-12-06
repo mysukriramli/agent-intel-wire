@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-06T14:51:11.308980+00:00",
+    "generated_at": "2026-12-06T23:43:20.976413+00:00",
     "total_items": 267,
     "schema_version": "1.0.0"
   },
@@ -1937,8 +1937,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.119,
-      "completion_cost_per_1m_usd": 0.895,
+      "prompt_cost_per_1m_usd": 0.12,
+      "completion_cost_per_1m_usd": 0.9,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2025,8 +2025,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 40960,
-      "prompt_cost_per_1m_usd": 0.083,
-      "completion_cost_per_1m_usd": 0.122,
+      "prompt_cost_per_1m_usd": 0.085,
+      "completion_cost_per_1m_usd": 0.125,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2442,9 +2442,9 @@
       "name": "DeepSeek: DeepSeek V3",
       "provider": "deepseek",
       "context_window_tokens": 163840,
-      "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.32,
-      "completion_cost_per_1m_usd": 0.89,
+      "max_output_tokens": 16000,
+      "prompt_cost_per_1m_usd": 0.2574,
+      "completion_cost_per_1m_usd": 1.0287,
       "supports_tools": true,
       "supports_structured_output": true
     },
