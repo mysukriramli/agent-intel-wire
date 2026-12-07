@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-07T05:03:39.201752+00:00",
+    "generated_at": "2026-12-07T17:49:38.619963+00:00",
     "total_items": 267,
     "schema_version": "1.0.0"
   },
@@ -441,8 +441,8 @@
       "provider": "openai",
       "context_window_tokens": 1050000,
       "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 5.5,
-      "completion_cost_per_1m_usd": 33.0,
+      "prompt_cost_per_1m_usd": 5.0,
+      "completion_cost_per_1m_usd": 30.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -771,7 +771,7 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.3,
+      "prompt_cost_per_1m_usd": 0.1259,
       "completion_cost_per_1m_usd": 4.4,
       "supports_tools": true,
       "supports_structured_output": true
@@ -892,8 +892,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.89,
-      "completion_cost_per_1m_usd": 1.5069,
+      "prompt_cost_per_1m_usd": 0.7674,
+      "completion_cost_per_1m_usd": 1.5851,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1937,8 +1937,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.12,
-      "completion_cost_per_1m_usd": 0.9,
+      "prompt_cost_per_1m_usd": 0.117,
+      "completion_cost_per_1m_usd": 0.878,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1949,7 +1949,7 @@
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
       "prompt_cost_per_1m_usd": 0.25,
-      "completion_cost_per_1m_usd": 2.0,
+      "completion_cost_per_1m_usd": 2.43,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1959,8 +1959,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.0675,
-      "completion_cost_per_1m_usd": 0.225,
+      "prompt_cost_per_1m_usd": 0.09,
+      "completion_cost_per_1m_usd": 0.27,
       "supports_tools": true,
       "supports_structured_output": true
     },
