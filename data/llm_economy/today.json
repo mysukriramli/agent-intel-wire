@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-06T23:43:20.976413+00:00",
+    "generated_at": "2026-12-07T05:03:39.201752+00:00",
     "total_items": 267,
     "schema_version": "1.0.0"
   },
@@ -441,8 +441,8 @@
       "provider": "openai",
       "context_window_tokens": 1050000,
       "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 5.0,
-      "completion_cost_per_1m_usd": 30.0,
+      "prompt_cost_per_1m_usd": 5.5,
+      "completion_cost_per_1m_usd": 33.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -771,7 +771,7 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.1307,
+      "prompt_cost_per_1m_usd": 0.3,
       "completion_cost_per_1m_usd": 4.4,
       "supports_tools": true,
       "supports_structured_output": true
@@ -2442,9 +2442,9 @@
       "name": "DeepSeek: DeepSeek V3",
       "provider": "deepseek",
       "context_window_tokens": 163840,
-      "max_output_tokens": 16000,
-      "prompt_cost_per_1m_usd": 0.2574,
-      "completion_cost_per_1m_usd": 1.0287,
+      "max_output_tokens": 16384,
+      "prompt_cost_per_1m_usd": 0.32,
+      "completion_cost_per_1m_usd": 0.89,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2596,9 +2596,9 @@
       "name": "Google: Gemma 3 27B",
       "provider": "google",
       "context_window_tokens": 131072,
-      "max_output_tokens": 117964,
+      "max_output_tokens": 16384,
       "prompt_cost_per_1m_usd": 0.08,
-      "completion_cost_per_1m_usd": 0.45,
+      "completion_cost_per_1m_usd": 0.16,
       "supports_tools": true,
       "supports_structured_output": true
     },
