@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-07T17:49:38.619963+00:00",
-    "total_items": 267,
+    "generated_at": "2026-12-08T05:53:03.033036+00:00",
+    "total_items": 271,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -441,8 +441,8 @@
       "provider": "openai",
       "context_window_tokens": 1050000,
       "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 5.0,
-      "completion_cost_per_1m_usd": 30.0,
+      "prompt_cost_per_1m_usd": 5.5,
+      "completion_cost_per_1m_usd": 33.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -553,6 +553,17 @@
       "max_output_tokens": 65536,
       "prompt_cost_per_1m_usd": 0.06,
       "completion_cost_per_1m_usd": 0.36,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "provider": "qwen",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "prompt_cost_per_1m_usd": 0.039,
+      "completion_cost_per_1m_usd": 0.29,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -771,7 +782,7 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.1259,
+      "prompt_cost_per_1m_usd": 0.3,
       "completion_cost_per_1m_usd": 4.4,
       "supports_tools": true,
       "supports_structured_output": true
@@ -892,8 +903,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.7674,
-      "completion_cost_per_1m_usd": 1.5851,
+      "prompt_cost_per_1m_usd": 0.89,
+      "completion_cost_per_1m_usd": 1.5069,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1937,8 +1948,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.117,
-      "completion_cost_per_1m_usd": 0.878,
+      "prompt_cost_per_1m_usd": 0.111,
+      "completion_cost_per_1m_usd": 0.835,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1959,8 +1970,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.09,
-      "completion_cost_per_1m_usd": 0.27,
+      "prompt_cost_per_1m_usd": 0.0445,
+      "completion_cost_per_1m_usd": 0.1633,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1972,6 +1983,17 @@
       "max_output_tokens": 32768,
       "prompt_cost_per_1m_usd": 0.0,
       "completion_cost_per_1m_usd": 0.0,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "provider": "google",
+      "context_window_tokens": 262144,
+      "max_output_tokens": 65536,
+      "prompt_cost_per_1m_usd": 0.045,
+      "completion_cost_per_1m_usd": 0.165,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2247,17 +2269,6 @@
       "max_output_tokens": 204800,
       "prompt_cost_per_1m_usd": 0.15,
       "completion_cost_per_1m_usd": 0.45,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
-      "name": "Mistral: Mistral Small 3.2 24B",
-      "provider": "mistralai",
-      "context_window_tokens": 256000,
-      "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.075,
-      "completion_cost_per_1m_usd": 0.2,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2559,6 +2570,17 @@
       "supports_structured_output": true
     },
     {
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "name": "Mistral: Mistral Small 3.2 24B",
+      "provider": "mistralai",
+      "context_window_tokens": 131072,
+      "max_output_tokens": 16384,
+      "prompt_cost_per_1m_usd": 0.075,
+      "completion_cost_per_1m_usd": 0.2,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
       "model_id": "qwen/qwen3-32b",
       "name": "Qwen: Qwen3 32B",
       "provider": "qwen",
@@ -2574,9 +2596,9 @@
       "name": "Google: Gemma 3 4B",
       "provider": "google",
       "context_window_tokens": 131072,
-      "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.05,
-      "completion_cost_per_1m_usd": 0.1,
+      "max_output_tokens": 117964,
+      "prompt_cost_per_1m_usd": 0.04,
+      "completion_cost_per_1m_usd": 0.05,
       "supports_tools": false,
       "supports_structured_output": true
     },
@@ -2823,6 +2845,17 @@
       "supports_structured_output": true
     },
     {
+      "model_id": "google/gemini-nano-banana-2.1:batch",
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "provider": "google",
+      "context_window_tokens": 65536,
+      "max_output_tokens": 58982,
+      "prompt_cost_per_1m_usd": 0.75,
+      "completion_cost_per_1m_usd": 3.75,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
       "model_id": "google/gemini-3.1-flash-lite-image",
       "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
       "provider": "google",
@@ -2830,6 +2863,17 @@
       "max_output_tokens": 58982,
       "prompt_cost_per_1m_usd": 0.25,
       "completion_cost_per_1m_usd": 1.5,
+      "supports_tools": false,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "google/gemini-3.1-flash-lite-image:batch",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+      "provider": "google",
+      "context_window_tokens": 65536,
+      "max_output_tokens": 58982,
+      "prompt_cost_per_1m_usd": 0.125,
+      "completion_cost_per_1m_usd": 0.75,
       "supports_tools": false,
       "supports_structured_output": true
     },
