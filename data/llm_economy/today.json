@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-09T19:37:55.552176+00:00",
+    "generated_at": "2026-12-10T11:58:06.785401+00:00",
     "total_items": 276,
     "schema_version": "1.0.0"
   },
@@ -638,9 +638,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 384000,
-      "prompt_cost_per_1m_usd": 0.02,
-      "completion_cost_per_1m_usd": 0.2,
+      "max_output_tokens": 943718,
+      "prompt_cost_per_1m_usd": 0.045,
+      "completion_cost_per_1m_usd": 0.25,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -782,7 +782,7 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.1294,
+      "prompt_cost_per_1m_usd": 0.1936,
       "completion_cost_per_1m_usd": 4.4,
       "supports_tools": true,
       "supports_structured_output": true
@@ -903,8 +903,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.7268,
-      "completion_cost_per_1m_usd": 1.5287,
+      "prompt_cost_per_1m_usd": 0.8688,
+      "completion_cost_per_1m_usd": 1.5217,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1959,8 +1959,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.12,
-      "completion_cost_per_1m_usd": 0.9,
+      "prompt_cost_per_1m_usd": 0.116,
+      "completion_cost_per_1m_usd": 0.869,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1992,8 +1992,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.0765,
-      "completion_cost_per_1m_usd": 0.2295,
+      "prompt_cost_per_1m_usd": 0.09,
+      "completion_cost_per_1m_usd": 0.27,
       "supports_tools": true,
       "supports_structured_output": true
     },
