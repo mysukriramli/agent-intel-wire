@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-11T05:14:03.025222+00:00",
-    "total_items": 276,
+    "generated_at": "2026-12-11T22:37:58.442567+00:00",
+    "total_items": 269,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -14,6 +14,28 @@
       "max_output_tokens": 16384,
       "prompt_cost_per_1m_usd": 0.1,
       "completion_cost_per_1m_usd": 0.3,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "provider": "openai",
+      "context_window_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "prompt_cost_per_1m_usd": 8.0,
+      "completion_cost_per_1m_usd": 40.0,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "openai/gpt-6.3-astra:batch",
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "provider": "openai",
+      "context_window_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "prompt_cost_per_1m_usd": 4.0,
+      "completion_cost_per_1m_usd": 20.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -441,8 +463,8 @@
       "provider": "openai",
       "context_window_tokens": 1050000,
       "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 5.5,
-      "completion_cost_per_1m_usd": 33.0,
+      "prompt_cost_per_1m_usd": 5.0,
+      "completion_cost_per_1m_usd": 30.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -682,7 +704,7 @@
       "name": "Google: Gemini 4 Argon (batch)",
       "provider": "google",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 943718,
+      "max_output_tokens": 32768,
       "prompt_cost_per_1m_usd": 2.0,
       "completion_cost_per_1m_usd": 10.0,
       "supports_tools": true,
@@ -704,9 +726,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.0498,
-      "completion_cost_per_1m_usd": 0.1992,
+      "max_output_tokens": 943718,
+      "prompt_cost_per_1m_usd": 0.05,
+      "completion_cost_per_1m_usd": 0.48,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -903,8 +925,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.4311,
-      "completion_cost_per_1m_usd": 1.5451,
+      "prompt_cost_per_1m_usd": 0.4919,
+      "completion_cost_per_1m_usd": 1.5862,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1778,39 +1800,6 @@
       "supports_structured_output": true
     },
     {
-      "model_id": "openai/gpt-5-image",
-      "name": "OpenAI: GPT-5 Image",
-      "provider": "openai",
-      "context_window_tokens": 400000,
-      "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 10.0,
-      "completion_cost_per_1m_usd": 10.0,
-      "supports_tools": false,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/gpt-5-pro",
-      "name": "OpenAI: GPT-5 Pro",
-      "provider": "openai",
-      "context_window_tokens": 400000,
-      "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 15.0,
-      "completion_cost_per_1m_usd": 120.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/gpt-5-pro:batch",
-      "name": "OpenAI: GPT-5 Pro (batch)",
-      "provider": "openai",
-      "context_window_tokens": 400000,
-      "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 7.5,
-      "completion_cost_per_1m_usd": 60.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
       "model_id": "openai/gpt-5",
       "name": "OpenAI: GPT-5",
       "provider": "openai",
@@ -1822,35 +1811,13 @@
       "supports_structured_output": true
     },
     {
-      "model_id": "openai/gpt-5:batch",
-      "name": "OpenAI: GPT-5 (batch)",
-      "provider": "openai",
-      "context_window_tokens": 400000,
-      "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 0.625,
-      "completion_cost_per_1m_usd": 5.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
       "model_id": "openai/gpt-5-mini",
       "name": "OpenAI: GPT-5 Mini",
       "provider": "openai",
       "context_window_tokens": 400000,
-      "max_output_tokens": 128000,
+      "max_output_tokens": 360000,
       "prompt_cost_per_1m_usd": 0.25,
       "completion_cost_per_1m_usd": 2.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/gpt-5-mini:batch",
-      "name": "OpenAI: GPT-5 Mini (batch)",
-      "provider": "openai",
-      "context_window_tokens": 400000,
-      "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 0.125,
-      "completion_cost_per_1m_usd": 1.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1859,20 +1826,9 @@
       "name": "OpenAI: GPT-5 Nano",
       "provider": "openai",
       "context_window_tokens": 400000,
-      "max_output_tokens": 128000,
+      "max_output_tokens": 360000,
       "prompt_cost_per_1m_usd": 0.05,
       "completion_cost_per_1m_usd": 0.4,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/gpt-5-nano:batch",
-      "name": "OpenAI: GPT-5 Nano (batch)",
-      "provider": "openai",
-      "context_window_tokens": 400000,
-      "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 0.025,
-      "completion_cost_per_1m_usd": 0.2,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1915,7 +1871,7 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.034,
+      "prompt_cost_per_1m_usd": 0.06,
       "completion_cost_per_1m_usd": 1.25,
       "supports_tools": true,
       "supports_structured_output": true
@@ -1960,7 +1916,7 @@
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
       "prompt_cost_per_1m_usd": 0.116,
-      "completion_cost_per_1m_usd": 0.867,
+      "completion_cost_per_1m_usd": 0.872,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1992,8 +1948,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.0329,
-      "completion_cost_per_1m_usd": 0.1206,
+      "prompt_cost_per_1m_usd": 0.0675,
+      "completion_cost_per_1m_usd": 0.2025,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2014,8 +1970,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.0433,
-      "completion_cost_per_1m_usd": 0.159,
+      "prompt_cost_per_1m_usd": 0.032,
+      "completion_cost_per_1m_usd": 0.117,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2069,8 +2025,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 40960,
-      "prompt_cost_per_1m_usd": 0.083,
-      "completion_cost_per_1m_usd": 0.122,
+      "prompt_cost_per_1m_usd": 0.085,
+      "completion_cost_per_1m_usd": 0.125,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2368,39 +2324,6 @@
       "max_output_tokens": 32000,
       "prompt_cost_per_1m_usd": 7.5,
       "completion_cost_per_1m_usd": 37.5,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/o3-pro",
-      "name": "OpenAI: o3 Pro",
-      "provider": "openai",
-      "context_window_tokens": 200000,
-      "max_output_tokens": 100000,
-      "prompt_cost_per_1m_usd": 20.0,
-      "completion_cost_per_1m_usd": 80.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/o3",
-      "name": "OpenAI: o3",
-      "provider": "openai",
-      "context_window_tokens": 200000,
-      "max_output_tokens": 100000,
-      "prompt_cost_per_1m_usd": 2.0,
-      "completion_cost_per_1m_usd": 8.0,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
-      "model_id": "openai/o3:batch",
-      "name": "OpenAI: o3 (batch)",
-      "provider": "openai",
-      "context_window_tokens": 200000,
-      "max_output_tokens": 100000,
-      "prompt_cost_per_1m_usd": 1.0,
-      "completion_cost_per_1m_usd": 4.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
