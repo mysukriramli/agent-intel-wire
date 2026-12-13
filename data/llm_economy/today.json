@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-12T12:53:43.869387+00:00",
+    "generated_at": "2026-12-13T07:11:25.030246+00:00",
     "total_items": 269,
     "schema_version": "1.0.0"
   },
@@ -584,8 +584,8 @@
       "provider": "qwen",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.039,
-      "completion_cost_per_1m_usd": 0.29,
+      "prompt_cost_per_1m_usd": 0.029,
+      "completion_cost_per_1m_usd": 0.175,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1111,9 +1111,9 @@
       "name": "Qwen: Qwen3.8 27B",
       "provider": "qwen",
       "context_window_tokens": 1024000,
-      "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.04,
-      "completion_cost_per_1m_usd": 1.35,
+      "max_output_tokens": 235929,
+      "prompt_cost_per_1m_usd": 0.06,
+      "completion_cost_per_1m_usd": 1.96,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1915,8 +1915,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.116,
-      "completion_cost_per_1m_usd": 0.869,
+      "prompt_cost_per_1m_usd": 0.12,
+      "completion_cost_per_1m_usd": 0.9,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2025,8 +2025,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 40960,
-      "prompt_cost_per_1m_usd": 0.085,
-      "completion_cost_per_1m_usd": 0.125,
+      "prompt_cost_per_1m_usd": 0.083,
+      "completion_cost_per_1m_usd": 0.122,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2178,9 +2178,9 @@
       "name": "Qwen: Qwen3 VL 235B A22B Instruct",
       "provider": "qwen",
       "context_window_tokens": 262144,
-      "max_output_tokens": 32768,
-      "prompt_cost_per_1m_usd": 0.21,
-      "completion_cost_per_1m_usd": 1.9,
+      "max_output_tokens": 16384,
+      "prompt_cost_per_1m_usd": 0.2,
+      "completion_cost_per_1m_usd": 0.88,
       "supports_tools": true,
       "supports_structured_output": true
     },
