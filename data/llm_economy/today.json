@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-17T12:02:49.815905+00:00",
-    "total_items": 272,
+    "generated_at": "2026-12-17T21:36:54.109807+00:00",
+    "total_items": 274,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -568,6 +568,28 @@
       "supports_structured_output": true
     },
     {
+      "model_id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "provider": "mistralai",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "prompt_cost_per_1m_usd": 0.105,
+      "completion_cost_per_1m_usd": 0.3,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "provider": "mistralai",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "prompt_cost_per_1m_usd": 0.0525,
+      "completion_cost_per_1m_usd": 0.15,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
       "model_id": "google/lyria-4",
       "name": "Google: Lyria 4",
       "provider": "google",
@@ -694,8 +716,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.045,
-      "completion_cost_per_1m_usd": 0.25,
+      "prompt_cost_per_1m_usd": 0.1,
+      "completion_cost_per_1m_usd": 0.4,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -958,8 +980,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.8882,
-      "completion_cost_per_1m_usd": 1.5082,
+      "prompt_cost_per_1m_usd": 0.8435,
+      "completion_cost_per_1m_usd": 1.5381,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1144,9 +1166,9 @@
       "name": "Qwen: Qwen3.8 27B",
       "provider": "qwen",
       "context_window_tokens": 1024000,
-      "max_output_tokens": 131072,
-      "prompt_cost_per_1m_usd": 0.035,
-      "completion_cost_per_1m_usd": 1.5,
+      "max_output_tokens": 900000,
+      "prompt_cost_per_1m_usd": 0.45,
+      "completion_cost_per_1m_usd": 3.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1981,8 +2003,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.09,
-      "completion_cost_per_1m_usd": 0.27,
+      "prompt_cost_per_1m_usd": 0.0765,
+      "completion_cost_per_1m_usd": 0.2295,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2058,8 +2080,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 40960,
-      "prompt_cost_per_1m_usd": 0.085,
-      "completion_cost_per_1m_usd": 0.125,
+      "prompt_cost_per_1m_usd": 0.07,
+      "completion_cost_per_1m_usd": 0.103,
       "supports_tools": true,
       "supports_structured_output": true
     },
