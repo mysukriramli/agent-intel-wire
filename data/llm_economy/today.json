@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-16T20:32:50.935429+00:00",
+    "generated_at": "2026-12-17T03:50:20.508978+00:00",
     "total_items": 273,
     "schema_version": "1.0.0"
   },
@@ -583,9 +583,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 131072,
-      "prompt_cost_per_1m_usd": 0.035,
-      "completion_cost_per_1m_usd": 0.22,
+      "max_output_tokens": 393216,
+      "prompt_cost_per_1m_usd": 0.034,
+      "completion_cost_per_1m_usd": 0.46,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -837,8 +837,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.66,
-      "completion_cost_per_1m_usd": 1.98,
+      "prompt_cost_per_1m_usd": 1.32,
+      "completion_cost_per_1m_usd": 3.96,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -958,8 +958,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.7335,
-      "completion_cost_per_1m_usd": 1.524,
+      "prompt_cost_per_1m_usd": 0.8882,
+      "completion_cost_per_1m_usd": 1.5082,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2123,9 +2123,9 @@
       "name": "Qwen: Qwen3.5 397B A17B",
       "provider": "qwen",
       "context_window_tokens": 262144,
-      "max_output_tokens": 64000,
-      "prompt_cost_per_1m_usd": 0.6,
-      "completion_cost_per_1m_usd": 3.6,
+      "max_output_tokens": 81920,
+      "prompt_cost_per_1m_usd": 0.45,
+      "completion_cost_per_1m_usd": 3.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
