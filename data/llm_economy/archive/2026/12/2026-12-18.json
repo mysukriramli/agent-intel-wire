@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-18T11:44:35.178193+00:00",
-    "total_items": 275,
+    "generated_at": "2026-12-18T17:03:09.312417+00:00",
+    "total_items": 276,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -568,6 +568,17 @@
       "supports_structured_output": true
     },
     {
+      "model_id": "google/gemini-helium",
+      "name": "Google: Gemini Helium",
+      "provider": "google",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "prompt_cost_per_1m_usd": 1.5,
+      "completion_cost_per_1m_usd": 7.5,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
       "model_id": "mistralai/mistral-5-flash",
       "name": "Mistral: Mistral 5 Flash",
       "provider": "mistralai",
@@ -606,8 +617,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.034,
-      "completion_cost_per_1m_usd": 0.5,
+      "prompt_cost_per_1m_usd": 0.15,
+      "completion_cost_per_1m_usd": 0.6,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -991,7 +1002,7 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.8882,
+      "prompt_cost_per_1m_usd": 0.8812,
       "completion_cost_per_1m_usd": 1.5082,
       "supports_tools": true,
       "supports_structured_output": true
@@ -1981,8 +1992,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.12,
-      "completion_cost_per_1m_usd": 0.9,
+      "prompt_cost_per_1m_usd": 0.117,
+      "completion_cost_per_1m_usd": 0.878,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2091,8 +2102,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 40960,
-      "prompt_cost_per_1m_usd": 0.066,
-      "completion_cost_per_1m_usd": 0.097,
+      "prompt_cost_per_1m_usd": 0.085,
+      "completion_cost_per_1m_usd": 0.125,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2475,9 +2486,9 @@
       "name": "DeepSeek: DeepSeek V3",
       "provider": "deepseek",
       "context_window_tokens": 163840,
-      "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.32,
-      "completion_cost_per_1m_usd": 0.89,
+      "max_output_tokens": 16000,
+      "prompt_cost_per_1m_usd": 0.2574,
+      "completion_cost_per_1m_usd": 1.0287,
       "supports_tools": true,
       "supports_structured_output": true
     },
