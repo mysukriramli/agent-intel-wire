@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-18T17:03:09.312417+00:00",
-    "total_items": 276,
+    "generated_at": "2026-12-18T21:24:40.781802+00:00",
+    "total_items": 277,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -579,6 +579,17 @@
       "supports_structured_output": true
     },
     {
+      "model_id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "provider": "google",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "prompt_cost_per_1m_usd": 0.75,
+      "completion_cost_per_1m_usd": 3.75,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
       "model_id": "mistralai/mistral-5-flash",
       "name": "Mistral: Mistral 5 Flash",
       "provider": "mistralai",
@@ -616,8 +627,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.15,
+      "max_output_tokens": 943718,
+      "prompt_cost_per_1m_usd": 0.034,
       "completion_cost_per_1m_usd": 0.6,
       "supports_tools": true,
       "supports_structured_output": true
@@ -638,9 +649,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.6,
-      "completion_cost_per_1m_usd": 1.45,
+      "max_output_tokens": 393216,
+      "prompt_cost_per_1m_usd": 0.55,
+      "completion_cost_per_1m_usd": 1.4,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2046,9 +2057,9 @@
       "name": "Google: Gemma 4 26B A4B  (TEE)",
       "provider": "google",
       "context_window_tokens": 262144,
-      "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.04,
-      "completion_cost_per_1m_usd": 0.146,
+      "max_output_tokens": 235929,
+      "prompt_cost_per_1m_usd": 0.032,
+      "completion_cost_per_1m_usd": 0.117,
       "supports_tools": true,
       "supports_structured_output": true
     },
