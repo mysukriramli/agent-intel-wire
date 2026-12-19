@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-18T21:24:40.781802+00:00",
+    "generated_at": "2026-12-19T02:59:32.938060+00:00",
     "total_items": 277,
     "schema_version": "1.0.0"
   },
@@ -627,8 +627,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.034,
+      "max_output_tokens": 393216,
+      "prompt_cost_per_1m_usd": 0.15,
       "completion_cost_per_1m_usd": 0.6,
       "supports_tools": true,
       "supports_structured_output": true
@@ -641,8 +641,8 @@
       "max_output_tokens": 384000,
       "prompt_cost_per_1m_usd": 0.05,
       "completion_cost_per_1m_usd": 0.15,
-      "supports_tools": false,
-      "supports_structured_output": false
+      "supports_tools": true,
+      "supports_structured_output": true
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -661,8 +661,8 @@
       "provider": "qwen",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.06,
-      "completion_cost_per_1m_usd": 0.36,
+      "prompt_cost_per_1m_usd": 0.02,
+      "completion_cost_per_1m_usd": 0.15,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -671,9 +671,9 @@
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "provider": "qwen",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.036,
-      "completion_cost_per_1m_usd": 0.22,
+      "max_output_tokens": 235929,
+      "prompt_cost_per_1m_usd": 0.029,
+      "completion_cost_per_1m_usd": 0.175,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1199,9 +1199,9 @@
       "name": "Qwen: Qwen3.8 27B",
       "provider": "qwen",
       "context_window_tokens": 1024000,
-      "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.04,
-      "completion_cost_per_1m_usd": 1.35,
+      "max_output_tokens": 235929,
+      "prompt_cost_per_1m_usd": 0.06,
+      "completion_cost_per_1m_usd": 1.96,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2003,8 +2003,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.117,
-      "completion_cost_per_1m_usd": 0.878,
+      "prompt_cost_per_1m_usd": 0.111,
+      "completion_cost_per_1m_usd": 0.835,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2036,8 +2036,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.0329,
-      "completion_cost_per_1m_usd": 0.1206,
+      "prompt_cost_per_1m_usd": 0.0562,
+      "completion_cost_per_1m_usd": 0.1688,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2082,6 +2082,17 @@
       "max_output_tokens": 32768,
       "prompt_cost_per_1m_usd": 0.0,
       "completion_cost_per_1m_usd": 0.0,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "provider": "google",
+      "context_window_tokens": 262144,
+      "max_output_tokens": 235929,
+      "prompt_cost_per_1m_usd": 0.096,
+      "completion_cost_per_1m_usd": 0.296,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2497,9 +2508,9 @@
       "name": "DeepSeek: DeepSeek V3",
       "provider": "deepseek",
       "context_window_tokens": 163840,
-      "max_output_tokens": 16000,
-      "prompt_cost_per_1m_usd": 0.2574,
-      "completion_cost_per_1m_usd": 1.0287,
+      "max_output_tokens": 16384,
+      "prompt_cost_per_1m_usd": 0.32,
+      "completion_cost_per_1m_usd": 0.89,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2559,17 +2570,6 @@
       "supports_structured_output": true
     },
     {
-      "model_id": "google/gemma-4-31b-it:tee",
-      "name": "Google: Gemma 4 31B (TEE)",
-      "provider": "google",
-      "context_window_tokens": 131072,
-      "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.12,
-      "completion_cost_per_1m_usd": 0.37,
-      "supports_tools": true,
-      "supports_structured_output": true
-    },
-    {
       "model_id": "mistralai/ministral-3b-2512",
       "name": "Mistral: Ministral 3 3B 2512",
       "provider": "mistralai",
@@ -2597,8 +2597,8 @@
       "provider": "openai",
       "context_window_tokens": 131072,
       "max_output_tokens": 117964,
-      "prompt_cost_per_1m_usd": 0.09,
-      "completion_cost_per_1m_usd": 0.36,
+      "prompt_cost_per_1m_usd": 0.037,
+      "completion_cost_per_1m_usd": 0.17,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2684,9 +2684,9 @@
       "name": "Google: Gemma 3 27B",
       "provider": "google",
       "context_window_tokens": 131072,
-      "max_output_tokens": 16384,
+      "max_output_tokens": 117964,
       "prompt_cost_per_1m_usd": 0.08,
-      "completion_cost_per_1m_usd": 0.16,
+      "completion_cost_per_1m_usd": 0.45,
       "supports_tools": true,
       "supports_structured_output": true
     },
