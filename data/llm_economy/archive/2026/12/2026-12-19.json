@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-19T02:59:32.938060+00:00",
-    "total_items": 277,
+    "generated_at": "2026-12-19T11:12:21.084842+00:00",
+    "total_items": 278,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -663,6 +663,17 @@
       "max_output_tokens": 65536,
       "prompt_cost_per_1m_usd": 0.02,
       "completion_cost_per_1m_usd": 0.15,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "provider": "qwen",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "prompt_cost_per_1m_usd": 0.03,
+      "completion_cost_per_1m_usd": 0.18,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2003,8 +2014,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.111,
-      "completion_cost_per_1m_usd": 0.835,
+      "prompt_cost_per_1m_usd": 0.12,
+      "completion_cost_per_1m_usd": 0.9,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2508,9 +2519,9 @@
       "name": "DeepSeek: DeepSeek V3",
       "provider": "deepseek",
       "context_window_tokens": 163840,
-      "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.32,
-      "completion_cost_per_1m_usd": 0.89,
+      "max_output_tokens": 16000,
+      "prompt_cost_per_1m_usd": 0.2574,
+      "completion_cost_per_1m_usd": 1.0287,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2684,9 +2695,9 @@
       "name": "Google: Gemma 3 27B",
       "provider": "google",
       "context_window_tokens": 131072,
-      "max_output_tokens": 117964,
+      "max_output_tokens": 16384,
       "prompt_cost_per_1m_usd": 0.08,
-      "completion_cost_per_1m_usd": 0.45,
+      "completion_cost_per_1m_usd": 0.16,
       "supports_tools": true,
       "supports_structured_output": true
     },
