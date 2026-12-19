@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-19T16:13:13.392683+00:00",
+    "generated_at": "2026-12-19T20:40:57.396483+00:00",
     "total_items": 278,
     "schema_version": "1.0.0"
   },
@@ -627,9 +627,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.15,
-      "completion_cost_per_1m_usd": 0.6,
+      "max_output_tokens": 943718,
+      "prompt_cost_per_1m_usd": 0.019,
+      "completion_cost_per_1m_usd": 0.095,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2135,8 +2135,8 @@
       "provider": "qwen",
       "context_window_tokens": 262144,
       "max_output_tokens": 40960,
-      "prompt_cost_per_1m_usd": 0.046,
-      "completion_cost_per_1m_usd": 0.068,
+      "prompt_cost_per_1m_usd": 0.06,
+      "completion_cost_per_1m_usd": 0.088,
       "supports_tools": true,
       "supports_structured_output": true
     },
