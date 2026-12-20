@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-20T02:45:24.661920+00:00",
+    "generated_at": "2026-12-20T11:21:09.318968+00:00",
     "total_items": 278,
     "schema_version": "1.0.0"
   },
@@ -2145,9 +2145,9 @@
       "name": "Qwen: Qwen3.5-35B-A3B",
       "provider": "qwen",
       "context_window_tokens": 262144,
-      "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.15,
-      "completion_cost_per_1m_usd": 1.0,
+      "max_output_tokens": 131072,
+      "prompt_cost_per_1m_usd": 0.065,
+      "completion_cost_per_1m_usd": 0.75,
       "supports_tools": true,
       "supports_structured_output": true
     },
