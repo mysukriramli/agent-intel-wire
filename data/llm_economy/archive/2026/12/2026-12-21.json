@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-21T13:46:13.630049+00:00",
-    "total_items": 278,
+    "generated_at": "2026-12-21T23:53:49.258056+00:00",
+    "total_items": 281,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -15,6 +15,17 @@
       "prompt_cost_per_1m_usd": 0.1,
       "completion_cost_per_1m_usd": 0.3,
       "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "provider": "openai",
+      "context_window_tokens": 1050000,
+      "max_output_tokens": 128000,
+      "prompt_cost_per_1m_usd": 40.0,
+      "completion_cost_per_1m_usd": 200.0,
+      "supports_tools": false,
       "supports_structured_output": true
     },
     {
@@ -629,7 +640,7 @@
       "context_window_tokens": 1048576,
       "max_output_tokens": 943718,
       "prompt_cost_per_1m_usd": 0.034,
-      "completion_cost_per_1m_usd": 0.6,
+      "completion_cost_per_1m_usd": 0.46,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1024,8 +1035,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.8882,
-      "completion_cost_per_1m_usd": 1.5082,
+      "prompt_cost_per_1m_usd": 0.6846,
+      "completion_cost_per_1m_usd": 1.5522,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1213,6 +1224,28 @@
       "max_output_tokens": 235929,
       "prompt_cost_per_1m_usd": 0.06,
       "completion_cost_per_1m_usd": 1.96,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "provider": "anthropic",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "prompt_cost_per_1m_usd": 4.0,
+      "completion_cost_per_1m_usd": 20.0,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "provider": "anthropic",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "prompt_cost_per_1m_usd": 2.0,
+      "completion_cost_per_1m_usd": 10.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2047,8 +2080,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.075,
-      "completion_cost_per_1m_usd": 0.225,
+      "prompt_cost_per_1m_usd": 0.0638,
+      "completion_cost_per_1m_usd": 0.1913,
       "supports_tools": true,
       "supports_structured_output": true
     },
