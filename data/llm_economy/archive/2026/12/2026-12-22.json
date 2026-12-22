@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-22T13:09:10.072253+00:00",
-    "total_items": 281,
+    "generated_at": "2026-12-22T22:36:26.314885+00:00",
+    "total_items": 283,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -638,9 +638,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.034,
-      "completion_cost_per_1m_usd": 0.46,
+      "max_output_tokens": 393216,
+      "prompt_cost_per_1m_usd": 0.15,
+      "completion_cost_per_1m_usd": 0.6,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -651,7 +651,7 @@
       "context_window_tokens": 1048576,
       "max_output_tokens": 943718,
       "prompt_cost_per_1m_usd": 0.045,
-      "completion_cost_per_1m_usd": 0.194,
+      "completion_cost_per_1m_usd": 0.174,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1035,8 +1035,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.8882,
-      "completion_cost_per_1m_usd": 1.5082,
+      "prompt_cost_per_1m_usd": 0.6913,
+      "completion_cost_per_1m_usd": 1.5451,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1239,6 +1239,17 @@
       "supports_structured_output": true
     },
     {
+      "model_id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "provider": "anthropic",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "prompt_cost_per_1m_usd": 2.0,
+      "completion_cost_per_1m_usd": 10.0,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
       "model_id": "anthropic/claude-sonnet-5.6",
       "name": "Anthropic: Claude Sonnet 5.6",
       "provider": "anthropic",
@@ -1246,6 +1257,17 @@
       "max_output_tokens": 128000,
       "prompt_cost_per_1m_usd": 2.0,
       "completion_cost_per_1m_usd": 10.0,
+      "supports_tools": true,
+      "supports_structured_output": true
+    },
+    {
+      "model_id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "provider": "anthropic",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "prompt_cost_per_1m_usd": 1.0,
+      "completion_cost_per_1m_usd": 5.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2002,7 +2024,7 @@
       "name": "Qwen: Qwen3.8 27B (TEE)",
       "provider": "qwen",
       "context_window_tokens": 262144,
-      "max_output_tokens": 65536,
+      "max_output_tokens": 235929,
       "prompt_cost_per_1m_usd": 0.04,
       "completion_cost_per_1m_usd": 1.25,
       "supports_tools": true,
@@ -2080,8 +2102,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.075,
-      "completion_cost_per_1m_usd": 0.225,
+      "prompt_cost_per_1m_usd": 0.0638,
+      "completion_cost_per_1m_usd": 0.1913,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2728,9 +2750,9 @@
       "name": "Google: Gemma 3 27B",
       "provider": "google",
       "context_window_tokens": 131072,
-      "max_output_tokens": 16384,
+      "max_output_tokens": 117964,
       "prompt_cost_per_1m_usd": 0.08,
-      "completion_cost_per_1m_usd": 0.16,
+      "completion_cost_per_1m_usd": 0.45,
       "supports_tools": true,
       "supports_structured_output": true
     },
