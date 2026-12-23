@@ -1,8 +1,8 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-22T22:36:26.314885+00:00",
-    "total_items": 283,
+    "generated_at": "2026-12-23T03:57:12.383390+00:00",
+    "total_items": 284,
     "schema_version": "1.0.0"
   },
   "models": [
@@ -474,8 +474,8 @@
       "provider": "openai",
       "context_window_tokens": 1050000,
       "max_output_tokens": 128000,
-      "prompt_cost_per_1m_usd": 5.0,
-      "completion_cost_per_1m_usd": 30.0,
+      "prompt_cost_per_1m_usd": 5.5,
+      "completion_cost_per_1m_usd": 33.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -638,9 +638,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.15,
-      "completion_cost_per_1m_usd": 0.6,
+      "max_output_tokens": 943718,
+      "prompt_cost_per_1m_usd": 0.034,
+      "completion_cost_per_1m_usd": 0.46,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -650,8 +650,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.045,
-      "completion_cost_per_1m_usd": 0.174,
+      "prompt_cost_per_1m_usd": 0.039,
+      "completion_cost_per_1m_usd": 0.149,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -914,8 +914,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.66,
-      "completion_cost_per_1m_usd": 1.98,
+      "prompt_cost_per_1m_usd": 1.32,
+      "completion_cost_per_1m_usd": 3.96,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1035,8 +1035,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.6913,
-      "completion_cost_per_1m_usd": 1.5451,
+      "prompt_cost_per_1m_usd": 0.8882,
+      "completion_cost_per_1m_usd": 1.5082,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2200,9 +2200,9 @@
       "name": "Qwen: Qwen3.5-35B-A3B",
       "provider": "qwen",
       "context_window_tokens": 262144,
-      "max_output_tokens": 131072,
-      "prompt_cost_per_1m_usd": 0.065,
-      "completion_cost_per_1m_usd": 0.75,
+      "max_output_tokens": 235929,
+      "prompt_cost_per_1m_usd": 0.15,
+      "completion_cost_per_1m_usd": 1.0,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2354,8 +2354,8 @@
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "provider": "qwen",
       "context_window_tokens": 262144,
-      "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.1,
+      "max_output_tokens": 16384,
+      "prompt_cost_per_1m_usd": 0.09,
       "completion_cost_per_1m_usd": 1.1,
       "supports_tools": true,
       "supports_structured_output": true
@@ -2592,6 +2592,17 @@
       "supports_structured_output": false
     },
     {
+      "model_id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "provider": "google",
+      "context_window_tokens": 131072,
+      "max_output_tokens": 65536,
+      "prompt_cost_per_1m_usd": 0.75,
+      "completion_cost_per_1m_usd": 3.75,
+      "supports_tools": true,
+      "supports_structured_output": false
+    },
+    {
       "model_id": "google/gemini-omni-1.2-flash",
       "name": "Google: Gemini Omni 1.2 Flash",
       "provider": "google",
@@ -2750,9 +2761,9 @@
       "name": "Google: Gemma 3 27B",
       "provider": "google",
       "context_window_tokens": 131072,
-      "max_output_tokens": 117964,
+      "max_output_tokens": 16384,
       "prompt_cost_per_1m_usd": 0.08,
-      "completion_cost_per_1m_usd": 0.45,
+      "completion_cost_per_1m_usd": 0.16,
       "supports_tools": true,
       "supports_structured_output": true
     },
