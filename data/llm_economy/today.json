@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-24T04:00:14.342822+00:00",
+    "generated_at": "2026-12-24T12:55:49.370544+00:00",
     "total_items": 284,
     "schema_version": "1.0.0"
   },
@@ -650,8 +650,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.035,
-      "completion_cost_per_1m_usd": 0.133,
+      "prompt_cost_per_1m_usd": 0.032,
+      "completion_cost_per_1m_usd": 0.123,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -914,8 +914,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 1.32,
-      "completion_cost_per_1m_usd": 3.96,
+      "prompt_cost_per_1m_usd": 0.66,
+      "completion_cost_per_1m_usd": 1.98,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2102,8 +2102,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.0638,
-      "completion_cost_per_1m_usd": 0.1913,
+      "prompt_cost_per_1m_usd": 0.075,
+      "completion_cost_per_1m_usd": 0.225,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2805,9 +2805,9 @@
       "name": "Meta: Llama 3.1 8B Instruct",
       "provider": "meta-llama",
       "context_window_tokens": 131072,
-      "max_output_tokens": 117964,
-      "prompt_cost_per_1m_usd": 0.05,
-      "completion_cost_per_1m_usd": 0.08,
+      "max_output_tokens": 16384,
+      "prompt_cost_per_1m_usd": 0.02,
+      "completion_cost_per_1m_usd": 0.04,
       "supports_tools": true,
       "supports_structured_output": true
     },
