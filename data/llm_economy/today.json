@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-25T22:16:57.450546+00:00",
+    "generated_at": "2026-12-26T03:44:55.311014+00:00",
     "total_items": 284,
     "schema_version": "1.0.0"
   },
@@ -650,8 +650,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.03,
-      "completion_cost_per_1m_usd": 0.176,
+      "prompt_cost_per_1m_usd": 0.026,
+      "completion_cost_per_1m_usd": 0.151,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2244,9 +2244,9 @@
       "name": "Qwen: Qwen3.5 397B A17B",
       "provider": "qwen",
       "context_window_tokens": 262144,
-      "max_output_tokens": 81920,
-      "prompt_cost_per_1m_usd": 0.45,
-      "completion_cost_per_1m_usd": 3.0,
+      "max_output_tokens": 235929,
+      "prompt_cost_per_1m_usd": 0.5,
+      "completion_cost_per_1m_usd": 3.6,
       "supports_tools": true,
       "supports_structured_output": true
     },
