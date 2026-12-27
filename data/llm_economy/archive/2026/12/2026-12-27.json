@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-27T12:19:09.781935+00:00",
+    "generated_at": "2026-12-27T21:39:57.477445+00:00",
     "total_items": 290,
     "schema_version": "1.0.0"
   },
@@ -650,8 +650,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.02,
-      "completion_cost_per_1m_usd": 0.115,
+      "prompt_cost_per_1m_usd": 0.023,
+      "completion_cost_per_1m_usd": 0.135,
       "supports_tools": true,
       "supports_structured_output": true
     },
