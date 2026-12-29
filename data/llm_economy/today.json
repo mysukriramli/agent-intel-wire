@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-29T14:10:39.319200+00:00",
+    "generated_at": "2026-12-29T22:55:48.192744+00:00",
     "total_items": 285,
     "schema_version": "1.0.0"
   },
@@ -672,8 +672,8 @@
       "provider": "qwen",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.02,
-      "completion_cost_per_1m_usd": 0.15,
+      "prompt_cost_per_1m_usd": 0.06,
+      "completion_cost_per_1m_usd": 0.36,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1035,7 +1035,7 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.89,
+      "prompt_cost_per_1m_usd": 0.8789,
       "completion_cost_per_1m_usd": 1.5069,
       "supports_tools": true,
       "supports_structured_output": true
@@ -2080,8 +2080,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.075,
-      "completion_cost_per_1m_usd": 0.225,
+      "prompt_cost_per_1m_usd": 0.0638,
+      "completion_cost_per_1m_usd": 0.1913,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2113,8 +2113,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.083,
-      "completion_cost_per_1m_usd": 0.139,
+      "prompt_cost_per_1m_usd": 0.103,
+      "completion_cost_per_1m_usd": 0.173,
       "supports_tools": true,
       "supports_structured_output": true
     },
