@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-30T04:01:56.212975+00:00",
+    "generated_at": "2026-12-30T13:21:27.337807+00:00",
     "total_items": 285,
     "schema_version": "1.0.0"
   },
@@ -639,8 +639,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.015,
-      "completion_cost_per_1m_usd": 0.06,
+      "prompt_cost_per_1m_usd": 0.15,
+      "completion_cost_per_1m_usd": 0.6,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -649,9 +649,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.038,
-      "completion_cost_per_1m_usd": 0.135,
+      "max_output_tokens": 384000,
+      "prompt_cost_per_1m_usd": 0.05,
+      "completion_cost_per_1m_usd": 0.15,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -1035,8 +1035,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.89,
-      "completion_cost_per_1m_usd": 1.5069,
+      "prompt_cost_per_1m_usd": 0.9,
+      "completion_cost_per_1m_usd": 1.7,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2080,8 +2080,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.0638,
-      "completion_cost_per_1m_usd": 0.1913,
+      "prompt_cost_per_1m_usd": 0.0455,
+      "completion_cost_per_1m_usd": 0.221,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2113,8 +2113,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.059,
-      "completion_cost_per_1m_usd": 0.098,
+      "prompt_cost_per_1m_usd": 0.061,
+      "completion_cost_per_1m_usd": 0.103,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2376,9 +2376,9 @@
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
       "provider": "qwen",
       "context_window_tokens": 262144,
-      "max_output_tokens": 235929,
-      "prompt_cost_per_1m_usd": 0.09,
-      "completion_cost_per_1m_usd": 0.3,
+      "max_output_tokens": 65536,
+      "prompt_cost_per_1m_usd": 0.1,
+      "completion_cost_per_1m_usd": 0.32,
       "supports_tools": true,
       "supports_structured_output": true
     },
