@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-30T13:21:27.337807+00:00",
+    "generated_at": "2026-12-30T23:04:07.188600+00:00",
     "total_items": 285,
     "schema_version": "1.0.0"
   },
@@ -1035,8 +1035,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 393216,
-      "prompt_cost_per_1m_usd": 0.9,
-      "completion_cost_per_1m_usd": 1.7,
+      "prompt_cost_per_1m_usd": 0.8991,
+      "completion_cost_per_1m_usd": 1.7982,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2113,8 +2113,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.061,
-      "completion_cost_per_1m_usd": 0.103,
+      "prompt_cost_per_1m_usd": 0.087,
+      "completion_cost_per_1m_usd": 0.146,
       "supports_tools": true,
       "supports_structured_output": true
     },
