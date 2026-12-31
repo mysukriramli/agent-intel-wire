@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2026-12-31T13:38:34.298021+00:00",
+    "generated_at": "2026-12-31T22:55:56.793006+00:00",
     "total_items": 283,
     "schema_version": "1.0.0"
   },
@@ -837,8 +837,8 @@
       "provider": "deepseek",
       "context_window_tokens": 1048576,
       "max_output_tokens": 943718,
-      "prompt_cost_per_1m_usd": 0.13,
-      "completion_cost_per_1m_usd": 0.59,
+      "prompt_cost_per_1m_usd": 0.05,
+      "completion_cost_per_1m_usd": 0.24,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2739,9 +2739,9 @@
       "name": "Google: Gemma 3 4B",
       "provider": "google",
       "context_window_tokens": 131072,
-      "max_output_tokens": 117964,
-      "prompt_cost_per_1m_usd": 0.04,
-      "completion_cost_per_1m_usd": 0.05,
+      "max_output_tokens": 16384,
+      "prompt_cost_per_1m_usd": 0.05,
+      "completion_cost_per_1m_usd": 0.1,
       "supports_tools": false,
       "supports_structured_output": true
     },
