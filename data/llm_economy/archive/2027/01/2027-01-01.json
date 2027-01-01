@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2027-01-01T14:07:51.940479+00:00",
+    "generated_at": "2027-01-01T22:59:09.176041+00:00",
     "total_items": 283,
     "schema_version": "1.0.0"
   },
@@ -606,8 +606,8 @@
       "provider": "mistralai",
       "context_window_tokens": 1048576,
       "max_output_tokens": 262144,
-      "prompt_cost_per_1m_usd": 0.084,
-      "completion_cost_per_1m_usd": 0.24,
+      "prompt_cost_per_1m_usd": 0.168,
+      "completion_cost_per_1m_usd": 0.48,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -617,8 +617,8 @@
       "provider": "mistralai",
       "context_window_tokens": 1048576,
       "max_output_tokens": 262144,
-      "prompt_cost_per_1m_usd": 0.042,
-      "completion_cost_per_1m_usd": 0.12,
+      "prompt_cost_per_1m_usd": 0.084,
+      "completion_cost_per_1m_usd": 0.24,
       "supports_tools": true,
       "supports_structured_output": true
     },
