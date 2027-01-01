@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "llm_economy",
-    "generated_at": "2027-01-01T04:32:53.053075+00:00",
+    "generated_at": "2027-01-01T14:07:51.940479+00:00",
     "total_items": 283,
     "schema_version": "1.0.0"
   },
@@ -859,8 +859,8 @@
       "provider": "google",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.825,
-      "completion_cost_per_1m_usd": 4.125,
+      "prompt_cost_per_1m_usd": 1.65,
+      "completion_cost_per_1m_usd": 8.25,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -870,8 +870,8 @@
       "provider": "google",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.375,
-      "completion_cost_per_1m_usd": 1.875,
+      "prompt_cost_per_1m_usd": 0.75,
+      "completion_cost_per_1m_usd": 3.75,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -892,8 +892,8 @@
       "provider": "google",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.75,
-      "completion_cost_per_1m_usd": 3.75,
+      "prompt_cost_per_1m_usd": 1.5,
+      "completion_cost_per_1m_usd": 7.5,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -903,8 +903,8 @@
       "provider": "google",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.375,
-      "completion_cost_per_1m_usd": 1.875,
+      "prompt_cost_per_1m_usd": 0.75,
+      "completion_cost_per_1m_usd": 3.75,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -947,8 +947,8 @@
       "provider": "google",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.75,
-      "completion_cost_per_1m_usd": 3.75,
+      "prompt_cost_per_1m_usd": 1.5,
+      "completion_cost_per_1m_usd": 7.5,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -958,8 +958,8 @@
       "provider": "google",
       "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.375,
-      "completion_cost_per_1m_usd": 1.875,
+      "prompt_cost_per_1m_usd": 0.75,
+      "completion_cost_per_1m_usd": 3.75,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2113,8 +2113,8 @@
       "provider": "google",
       "context_window_tokens": 262144,
       "max_output_tokens": 16384,
-      "prompt_cost_per_1m_usd": 0.079,
-      "completion_cost_per_1m_usd": 0.132,
+      "prompt_cost_per_1m_usd": 0.059,
+      "completion_cost_per_1m_usd": 0.098,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2651,9 +2651,9 @@
       "name": "OpenAI: gpt-oss-safeguard-20b",
       "provider": "openai",
       "context_window_tokens": 131072,
-      "max_output_tokens": 65536,
-      "prompt_cost_per_1m_usd": 0.17,
-      "completion_cost_per_1m_usd": 0.36,
+      "max_output_tokens": 117964,
+      "prompt_cost_per_1m_usd": 0.07,
+      "completion_cost_per_1m_usd": 0.2,
       "supports_tools": true,
       "supports_structured_output": true
     },
@@ -2805,9 +2805,9 @@
       "name": "Meta: Llama 3.1 8B Instruct",
       "provider": "meta-llama",
       "context_window_tokens": 131072,
-      "max_output_tokens": 117964,
-      "prompt_cost_per_1m_usd": 0.05,
-      "completion_cost_per_1m_usd": 0.08,
+      "max_output_tokens": 16384,
+      "prompt_cost_per_1m_usd": 0.02,
+      "completion_cost_per_1m_usd": 0.04,
       "supports_tools": true,
       "supports_structured_output": true
     },
